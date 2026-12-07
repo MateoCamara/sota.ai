@@ -112,8 +112,11 @@ If you use this tool in your research, please cite the article where it was deve
   title={Neural Audio Synthesis for Sound Effects: A Scope Review},
   author={C{\'a}mara, Mateo and Marcos, Fernando and Bargum, Anders R and Erkut, Cumhur and Reiss, Joshua and Blanco, Jos{\'e} Luis},
   journal={IEEE Transactions on Audio, Speech and Language Processing},
-  year={2025},
-  publisher={IEEE}
+  volume={34},
+  pages={427--445},
+  year={2026},
+  publisher={IEEE},
+  doi={10.1109/TASLPRO.2025.3646080}
 }
 ```
 
